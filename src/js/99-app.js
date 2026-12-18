@@ -131,6 +131,26 @@
     if (!mesmo) miniIniciar(b);
   });
 
+  /* ----- vídeos: o YouTube só é chamado quando a pessoa aperta para tocar ----- */
+  document.addEventListener('click', ev => {
+    const capa = ev.target.closest('.video-capa');
+    if (!capa) return;
+    const fig = capa.closest('.video'), id = fig.dataset.yt;
+    if (!/^[\w-]{11}$/.test(id)) return;
+    const quadro = VX.el('div', { class: 'video-quadro' }, VX.el('iframe', {
+      src: 'https://www.youtube-nocookie.com/embed/' + id + '?autoplay=1&rel=0',
+      title: fig.dataset.titulo || 'Vídeo',
+      allow: 'accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share',
+      allowfullscreen: true,
+      referrerpolicy: 'strict-origin-when-cross-origin'
+    }));
+    fig._capa = capa;
+    capa.replaceWith(quadro);
+  });
+  VX.on('rota', () => {
+    $$('.video .video-quadro').forEach(q => { const fig = q.closest('.video'); if (fig._capa) q.replaceWith(fig._capa); else q.remove(); });
+  });
+
   /* ----- instalação e uso offline (fora do Claude) ----- */
   if ('serviceWorker' in navigator && !window.claude && location.protocol === 'https:') {
     window.addEventListener('load', () => { navigator.serviceWorker.register('sw.js').catch(() => {}); });

@@ -24,8 +24,13 @@ As observações da terceira coluna são {OUVIDO}. As listas de músicas de cada
 
 ## Vídeos e áudio que valem o tempo
 
-- **A laringe de Will Ramos filmada.** O primeiro documentário do canal The Charismatic Voice mostra a laringoscopia inteira. [Assistir no YouTube](https://www.youtube.com/watch?v=Ua8SuWNPrLE).
-- **As duas visitas ao laboratório.** O relato de Elizabeth Zharoff, com o segundo documentário, sobre ressonância e eletromiografia. [Patient zero: Will Ramos](https://thecharismaticvoice.com/patient-zero-will-ramos/).
+**A laringe de Will Ramos filmada.** O primeiro documentário do canal The Charismatic Voice mostra a laringoscopia inteira, com os pesquisadores de Utah comentando cada som. Se for ver só um vídeo, veja este.
+
+[[video:Ua8SuWNPrLE | A laringe de Will Ramos filmada | The Charismatic Voice · 52 minutos · em inglês]]
+
+Mais material, em páginas de fora:
+
+- **As duas visitas ao laboratório.** O relato de Elizabeth Zharoff sobre o que foi feito em 2022 e em 2024: laringoscopia, ressonância e eletromiografia. [Patient zero: Will Ramos](https://thecharismaticvoice.com/patient-zero-will-ramos/).
 - **Como Will Ramos aprendeu a gritar.** Entrevista em vídeo da série da Loudwire, com o aquecimento de canto de garganta. [Loudwire](https://loudwire.com/how-lorna-shore-will-ramos-learned-scream/).
 - **False cord demonstrado no rádio.** Mark Garrett, do Kardashev, faz vários gritos ao vivo e explica cada um. [Science Friday](https://www.sciencefriday.com/segments/death-metal-vocal-research/).
 - **Cada efeito visto por dentro.** O site de pesquisa da Complete Vocal Technique tem uma página para cada efeito (distortion, rattle, growl e grunt), com a descrição e o vídeo da laringe. [CVT Research](https://cvtresearch.com/effects/).

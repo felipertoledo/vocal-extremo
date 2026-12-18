@@ -110,6 +110,8 @@ Em 2022, a cantora lírica e youtuber Elizabeth Zharoff levou Will Ramos, do Lor
 - Depois de dezenas de sons diferentes, ele deu **nota 2 de 10** para a própria fadiga. A equipe classificou a saúde vocal dele como fantástica [r:28].
 - O estudo foi ampliado para nove vocalistas. A variação entre eles é grande: **sons parecidos saem de manobras diferentes**. Em *growl* e gutural, a epiglote e a base da língua tapam a visão da câmera [r:29,30].
 
+[[video:Ua8SuWNPrLE | A laringe de Will Ramos filmada | The Charismatic Voice · 52 minutos · em inglês]]
+
 :::cuidado Leia como preliminar
 Até dezembro de 2026 não encontrei artigo indexado no PubMed com esses dados. As fontes são o comunicado da universidade, entrevistas e os documentários. O que está acima é relato de pesquisadores sobre poucos vocalistas de elite, sem revisão por pares.
 :::

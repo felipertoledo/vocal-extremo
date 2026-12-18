@@ -22,6 +22,7 @@ Sintaxe extra nas aulas:
   {LAB} {CLIN} {OFICIO} {OUVIDO}         selo do nível de certeza
   [r:1,4]                                citação das referências 1 e 4
   [[w:laringe]]                          ponto de montagem de um componente interativo
+  [[video:ID | título | detalhe]]        vídeo do YouTube, carregado só quando a pessoa aperta para tocar
 """
 import hashlib
 import html
@@ -119,6 +120,22 @@ def pre(md, por_n, onde):
         lambda m: f'<div class="w" data-w="{m.group(1)}" data-arg="{esc(m.group(2) or "")}"></div>',
         txt,
     )
+
+    def video(m):
+        partes = [p.strip() for p in m.group(1).split("|")]
+        if len(partes) != 3 or not re.fullmatch(r"[\w-]{11}", partes[0]):
+            sys.exit(f"{onde}: vídeo inválido: {m.group(0)}")
+        ident, titulo, detalhe = partes
+        return (
+            f'<figure class="video" data-yt="{ident}" data-titulo="{esc(titulo)}">'
+            f'<button class="video-capa" type="button"><span class="video-play" aria-hidden="true"></span>'
+            f'<span class="video-t">{esc(titulo)}</span><span class="video-s">{esc(detalhe)}</span>'
+            f'<span class="video-a">Tocar aqui</span></button>'
+            f'<figcaption>O vídeo só é carregado do YouTube quando você aperta para tocar. A partir daí o YouTube recebe os dados de acesso de sempre. '
+            f'<a href="https://www.youtube.com/watch?v={ident}">Abrir no YouTube</a></figcaption></figure>'
+        )
+
+    txt = re.sub(r"\[\[video:([^\]]+)\]\]", video, txt)
     return txt
 
 

@@ -20,7 +20,7 @@ Curso interativo, em português, sobre vocal extremo: como a distorção é prod
 
 ## Privacidade
 
-O site não tem servidor, conta, cookies nem medição de audiência, e não carrega nada de outros endereços. Progresso, diário e medidas ficam no armazenamento local do navegador de quem usa. O áudio do microfone é analisado no próprio aparelho e não é gravado nem enviado. Os links para YouTube e outras fontes só abrem quando clicados.
+O site não tem servidor, conta, cookies nem medição de audiência, e não carrega nada de outros endereços ao abrir. Progresso, diário e medidas ficam no armazenamento local do navegador de quem usa. O áudio do microfone é analisado no próprio aparelho e não é gravado nem enviado. O vídeo incorporado só é pedido ao YouTube quando a pessoa aperta para tocar, e os links para outras fontes só abrem quando clicados.
 
 ## Estrutura
 
@@ -53,6 +53,7 @@ testes/
    - `:::pare`, `:::cuidado`, `:::lab`, `:::nota` e `:::oficio` abrem caixas
    - `{LAB}`, `{CLIN}`, `{OFICIO}` e `{OUVIDO}` põem o selo de certeza
    - `[r:1,4]` cita as referências 1 e 4 de `referencias.json`
+   - `[[video:ID | título | detalhe]]` incorpora um vídeo do YouTube, carregado só no clique
 2. Gere a página:
    ```
    pip install markdown
@@ -62,7 +63,12 @@ testes/
    ```
    node testes/fumaca.js
    ```
-4. Envie `src/`, `index.html` e `sw.js` no mesmo commit. O GitHub Pages publica o que está na raiz do ramo `main`.
+4. Envie `src/`, `index.html` e `sw.js` no mesmo commit, para os dois ramos:
+   ```
+   git push origin main main:gh-pages
+   ```
+
+O GitHub Pages publica a raiz do ramo `gh-pages`, que é uma cópia do `main`. Para ficar com um ramo só, troque a origem para `main` em Settings → Pages e apague o `gh-pages`.
 
 Se mexer nas fontes ou nos formatos do sintetizador (`src/js/10-sintese.js`), rode `node testes/calibrar.js` e `python3 build.py` de novo, para os volumes continuarem equilibrados.
 

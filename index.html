@@ -145,6 +145,16 @@ td strong{color:var(--tinta)}
 figure{margin:0 0 24px}
 figcaption{margin-top:8px;font:400 14px/1.45 var(--f-ui);color:var(--tinta-3)}
 .prosa figure{overflow-x:auto}
+.video{max-width:760px!important}
+.video-capa,.video-quadro{display:grid;width:100%;aspect-ratio:16/9;border:1px solid var(--linha);border-radius:6px;background:#0b0908;overflow:hidden}
+.video-capa{place-content:center;justify-items:center;gap:8px;padding:18px;cursor:pointer;text-align:center;background:radial-gradient(120% 90% at 50% 40%,#2a1512 0,#0b0908 70%)}
+.video-capa:hover{border-color:var(--sangue)}
+.video-play{width:64px;height:64px;border-radius:50%;background:var(--sangue);position:relative}
+.video-play::after{content:"";position:absolute;left:25px;top:18px;border-style:solid;border-width:14px 0 14px 22px;border-color:transparent transparent transparent #160907}
+.video-t{font:700 clamp(19px,3vw,26px)/1.1 var(--f-titulo);text-transform:uppercase;letter-spacing:.03em;color:var(--tinta);max-width:26ch;text-wrap:balance}
+.video-s{font:400 14px/1.4 var(--f-ui);color:var(--tinta-2)}
+.video-a{font:600 12px/1 var(--f-ui);letter-spacing:.14em;text-transform:uppercase;color:var(--latao)}
+.video-quadro iframe{width:100%;height:100%;border:0}
 .prosa figure>svg{display:block;width:100%;min-width:560px;height:auto}
 .caixa{margin:0 0 22px;padding:14px 18px 4px;border:1px solid var(--linha);border-left:4px solid var(--tinta-3);border-radius:4px;background:var(--chapa);font-size:16.5px}
 .caixa-t{margin:0 0 6px!important;font:700 13px/1.2 var(--f-ui);letter-spacing:.14em;text-transform:uppercase;color:var(--tinta-2)}
@@ -608,6 +618,8 @@ canvas.tela{display:block;width:100%;border:1px solid var(--linha);border-radius
 <li>Depois de dezenas de sons diferentes, ele deu <strong>nota 2 de 10</strong> para a própria fadiga. A equipe classificou a saúde vocal dele como fantástica <sup class="cit"><a href="#referencias" data-ref="28" title="University of Utah Health, 2024">28</a></sup>.</li>
 <li>O estudo foi ampliado para nove vocalistas. A variação entre eles é grande: <strong>sons parecidos saem de manobras diferentes</strong>. Em <em>growl</em> e gutural, a epiglote e a base da língua tapam a visão da câmera <sup class="cit"><a href="#referencias" data-ref="29" title="The Scientist, 2025">29</a>, <a href="#referencias" data-ref="30" title="Science Friday, 2025">30</a></sup>.</li>
 </ul>
+<figure class="video" data-yt="Ua8SuWNPrLE" data-titulo="A laringe de Will Ramos filmada"><button class="video-capa" type="button"><span class="video-play" aria-hidden="true"></span><span class="video-t">A laringe de Will Ramos filmada</span><span class="video-s">The Charismatic Voice · 52 minutos · em inglês</span><span class="video-a">Tocar aqui</span></button><figcaption>O vídeo só é carregado do YouTube quando você aperta para tocar. A partir daí o YouTube recebe os dados de acesso de sempre. <a href="https://www.youtube.com/watch?v=Ua8SuWNPrLE" target="_blank" rel="noopener">Abrir no YouTube</a></figcaption></figure>
+
 <aside class="caixa caixa-cuidado">
 <p class="caixa-t">Leia como preliminar</p>
 <p>Até dezembro de 2026 não encontrei artigo indexado no PubMed com esses dados. As fontes são o comunicado da universidade, entrevistas e os documentários. O que está acima é relato de pesquisadores sobre poucos vocalistas de elite, sem revisão por pares.</p>
@@ -2849,9 +2861,12 @@ canvas.tela{display:block;width:100%;border:1px solid var(--linha);border-radius
 </table></div>
 <p>As observações da terceira coluna são <span class="ev ev-ouvido" title="Leitura de ouvido de como alguém soa. Pode estar errada">OUVIDO</span>. As listas de músicas de cada banda estão nas aulas do <a href="#aula-hardcore">módulo 7</a>.</p>
 <h2>Vídeos e áudio que valem o tempo</h2>
+<p><strong>A laringe de Will Ramos filmada.</strong> O primeiro documentário do canal The Charismatic Voice mostra a laringoscopia inteira, com os pesquisadores de Utah comentando cada som. Se for ver só um vídeo, veja este.</p>
+<figure class="video" data-yt="Ua8SuWNPrLE" data-titulo="A laringe de Will Ramos filmada"><button class="video-capa" type="button"><span class="video-play" aria-hidden="true"></span><span class="video-t">A laringe de Will Ramos filmada</span><span class="video-s">The Charismatic Voice · 52 minutos · em inglês</span><span class="video-a">Tocar aqui</span></button><figcaption>O vídeo só é carregado do YouTube quando você aperta para tocar. A partir daí o YouTube recebe os dados de acesso de sempre. <a href="https://www.youtube.com/watch?v=Ua8SuWNPrLE" target="_blank" rel="noopener">Abrir no YouTube</a></figcaption></figure>
+
+<p>Mais material, em páginas de fora:</p>
 <ul>
-<li><strong>A laringe de Will Ramos filmada.</strong> O primeiro documentário do canal The Charismatic Voice mostra a laringoscopia inteira. <a href="https://www.youtube.com/watch?v=Ua8SuWNPrLE" target="_blank" rel="noopener">Assistir no YouTube</a>.</li>
-<li><strong>As duas visitas ao laboratório.</strong> O relato de Elizabeth Zharoff, com o segundo documentário, sobre ressonância e eletromiografia. <a href="https://thecharismaticvoice.com/patient-zero-will-ramos/" target="_blank" rel="noopener">Patient zero: Will Ramos</a>.</li>
+<li><strong>As duas visitas ao laboratório.</strong> O relato de Elizabeth Zharoff sobre o que foi feito em 2022 e em 2024: laringoscopia, ressonância e eletromiografia. <a href="https://thecharismaticvoice.com/patient-zero-will-ramos/" target="_blank" rel="noopener">Patient zero: Will Ramos</a>.</li>
 <li><strong>Como Will Ramos aprendeu a gritar.</strong> Entrevista em vídeo da série da Loudwire, com o aquecimento de canto de garganta. <a href="https://loudwire.com/how-lorna-shore-will-ramos-learned-scream/" target="_blank" rel="noopener">Loudwire</a>.</li>
 <li><strong>False cord demonstrado no rádio.</strong> Mark Garrett, do Kardashev, faz vários gritos ao vivo e explica cada um. <a href="https://www.sciencefriday.com/segments/death-metal-vocal-research/" target="_blank" rel="noopener">Science Friday</a>.</li>
 <li><strong>Cada efeito visto por dentro.</strong> O site de pesquisa da Complete Vocal Technique tem uma página para cada efeito (distortion, rattle, growl e grunt), com a descrição e o vídeo da laringe. <a href="https://cvtresearch.com/effects/" target="_blank" rel="noopener">CVT Research</a>.</li>
@@ -3080,7 +3095,7 @@ canvas.tela{display:block;width:100%;border:1px solid var(--linha);border-radius
 <li id="ref-32" value="32">NPR. Death metal&#x27;s brutal growl may hold clues to healing damaged voices. 28 de dezembro de 2025. <a href="https://www.npr.org/2025/12/28/nx-s1-5606915/death-metals-brutal-growl-may-hold-clues-to-healing-damaged-voices" target="_blank" rel="noopener">abrir a fonte</a><span class="ref-nota">Stark descreve que a vibração das pregas vocais não é o centro desse estilo de canto.</span></li>
 <li id="ref-33" value="33">Complete Vocal Institute. Levels of the vocal tract. <a href="https://completevocalinstitute.com/levels-of-the-vocal-tract/" target="_blank" rel="noopener">abrir a fonte</a><span class="ref-nota">Os níveis do trato vocal em que cada efeito é produzido, segundo a Complete Vocal Technique.</span></li>
 <li id="ref-34" value="34">Termos utilizados por cantores para identificar distorções vocais intencionais no Brasil. Música Popular em Revista, Unicamp. <a href="https://econtents.bc.unicamp.br/inpec/index.php/muspop/article/download/13165/8571/25608" target="_blank" rel="noopener">abrir a fonte</a><span class="ref-nota">Questionário de 2017. Termos mais citados: drive, growl, gutural, creaky, voz rasgada e scream. Autoria e ano completos na página do artigo.</span></li>
-<li id="ref-35" value="35">The Charismatic Voice. Patient zero: Will Ramos. <a href="https://thecharismaticvoice.com/patient-zero-will-ramos/" target="_blank" rel="noopener">abrir a fonte</a><span class="ref-nota">Relato de Elizabeth Zharoff sobre as duas visitas ao laboratório, em 2022 e 2024, com os documentários.</span></li>
+<li id="ref-35" value="35">The Charismatic Voice. Patient zero: Will Ramos. <a href="https://thecharismaticvoice.com/patient-zero-will-ramos/" target="_blank" rel="noopener">abrir a fonte</a><span class="ref-nota">Relato de Elizabeth Zharoff sobre as duas visitas ao laboratório, em 2022 e em 2024, e os exames feitos em cada uma.</span></li>
 <li id="ref-36" value="36">Bonedo. Die Wissenschaft hinter Metal Vocals: Will Ramos und The Charismatic Voice erforschen gutturalen Gesang. <a href="https://www.bonedo.de/artikel/die-wissenschaft-hinter-metal-vocals-will-ramos-und-the-charismatic-voice-erforschen-gutturalen-gesang/" target="_blank" rel="noopener">abrir a fonte</a><span class="ref-nota">Resumo em texto, em alemão, do que os dois documentários mostram.</span></li>
 <li id="ref-49" value="49">Laryngopedia. False cord phonation. <a href="https://laryngopedia.com/?p=4480" target="_blank" rel="noopener">abrir a fonte</a><span class="ref-nota">Imagens de laringoscopia das pregas vestibulares vibrando.</span></li>
 </ol>
@@ -5223,6 +5238,26 @@ VX.narra = (function () {
     const mesmo = mt && mt.b === b;
     miniParar();
     if (!mesmo) miniIniciar(b);
+  });
+
+  /* ----- vídeos: o YouTube só é chamado quando a pessoa aperta para tocar ----- */
+  document.addEventListener('click', ev => {
+    const capa = ev.target.closest('.video-capa');
+    if (!capa) return;
+    const fig = capa.closest('.video'), id = fig.dataset.yt;
+    if (!/^[\w-]{11}$/.test(id)) return;
+    const quadro = VX.el('div', { class: 'video-quadro' }, VX.el('iframe', {
+      src: 'https://www.youtube-nocookie.com/embed/' + id + '?autoplay=1&rel=0',
+      title: fig.dataset.titulo || 'Vídeo',
+      allow: 'accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share',
+      allowfullscreen: true,
+      referrerpolicy: 'strict-origin-when-cross-origin'
+    }));
+    fig._capa = capa;
+    capa.replaceWith(quadro);
+  });
+  VX.on('rota', () => {
+    $$('.video .video-quadro').forEach(q => { const fig = q.closest('.video'); if (fig._capa) q.replaceWith(fig._capa); else q.remove(); });
   });
 
   /* ----- instalação e uso offline (fora do Claude) ----- */

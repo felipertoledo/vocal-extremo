@@ -2,7 +2,7 @@
    A página (index.html) é buscada na rede primeiro, para receber atualizações, e cai no cache quando não há conexão.
    Ícones, manifesto e fontes vão do cache primeiro.
    Este arquivo é o modelo: build.py preenche a versão e a lista de arquivos e grava sw.js na raiz. */
-const CACHE = 'vocal-extremo-b5b99eba12';
+const CACHE = 'vocal-extremo-3ad7cc8a0b';
 const NUCLEO = ["./", "index.html", "manifest.webmanifest", "icons/icon-192.png", "icons/icon-512.png", "icons/icon.svg", "fontes/barlow-condensed-latin-500-normal.woff2", "fontes/barlow-condensed-latin-600-normal.woff2", "fontes/barlow-condensed-latin-700-normal.woff2", "fontes/barlow-latin-400-normal.woff2", "fontes/barlow-latin-500-normal.woff2", "fontes/barlow-latin-600-normal.woff2", "fontes/jetbrains-mono-latin-400-normal.woff2", "fontes/jetbrains-mono-latin-600-normal.woff2", "fontes/pirata-one-latin-400-normal.woff2", "fontes/source-serif-4-latin-400-italic.woff2", "fontes/source-serif-4-latin-400-normal.woff2", "fontes/source-serif-4-latin-600-normal.woff2"];
 
 self.addEventListener('install', ev => {
