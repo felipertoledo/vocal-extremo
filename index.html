@@ -447,7 +447,13 @@ canvas.tela{display:block;width:100%;border:1px solid var(--linha);border-radius
 <li><strong>Um exame de base tem valor.</strong> Se você já tem rouquidão frequente, fuma ou pretende levar o canto a sério, uma videolaringoscopia antes de aumentar a carga mostra o ponto de partida e facilita qualquer comparação futura <span class="ev ev-oficio" title="Consenso de professores e vocalistas. Funciona na prática, mas ninguém mediu">OFÍCIO</span>.</li>
 </ul>
 <h2>Onde fica o seu progresso</h2>
-<p>Aulas concluídas, treinos, medidas e anotações ficam salvos neste navegador, sem conta e sem servidor. Para levar ao celular, use <em>Exportar</em> no <a href="#diario">diário</a>.</p></div><footer class="aula-nav"><span></span><a class="prox" href="#aula-seguranca"><span>Próxima</span>Sinais de parada e regras de segurança</a></footer></section>
+<p>Aulas concluídas, treinos, medidas e anotações ficam salvos neste navegador, sem conta e sem servidor. Para levar ao celular, use <em>Exportar</em> no <a href="#diario">diário</a>.</p>
+<h2>No celular</h2>
+<ul>
+<li><strong>Instalar.</strong> No menu do navegador, escolha <em>Adicionar à tela inicial</em> ou <em>Instalar aplicativo</em>. Depois da primeira visita, o curso abre sem internet.</li>
+<li><strong>Som.</strong> Os sinais do cronômetro e os modelos sintéticos usam o áudio do navegador. No iPhone eles ficam mudos com a chave de silêncio ligada.</li>
+<li><strong>Tela.</strong> Durante o treino guiado a página pede ao aparelho para não apagar a tela. Se ela apagar mesmo assim, o cronômetro continua de onde parou quando você voltar.</li>
+</ul></div><footer class="aula-nav"><span></span><a class="prox" href="#aula-seguranca"><span>Próxima</span>Sinais de parada e regras de segurança</a></footer></section>
 <section class="view aula" id="aula-seguranca" data-mod="0"><header class="aula-h"><p class="olho">Módulo 0 · Antes de gritar · aula 2 de 2</p><h1>Sinais de parada e regras de segurança</h1><div class="aula-meta"><span>7 min de leitura</span><button class="btn btn-fino" type="button" data-narrar hidden>Ouvir a aula</button><label class="feito"><input type="checkbox" data-feita="aula-seguranca"> Concluída</label></div></header><div class="prosa"><h2>O semáforo</h2>
 <p>Esta é a aula mais importante do curso. Decore antes de emitir o primeiro som.</p>
 <aside class="caixa caixa-pare">
@@ -4677,20 +4683,26 @@ VX.roteiros = (function () {
     entrar(exec.i + 1);
   }
   function tique() {
-    const agora = performance.now(), dt = agora - exec.ultimo;
+    /* O teto no passo de tempo faz o relógio retomar de onde parou se a tela apagou ou a aba dormiu, em vez de saltar. */
+    const agora = performance.now(), dt = Math.min(agora - exec.ultimo, 1500);
     exec.ultimo = agora;
     if (exec.pausado) return;
     exec.ate -= dt; exec.ativo += dt; exec.prog += dt;
     if (exec.ate <= 0) avancar();
     if (exec) pintar();
   }
+  function manterTela() {
+    try { if (navigator.wakeLock) navigator.wakeLock.request('screen').then(t => { if (exec) exec.trava = t; else t.release(); }).catch(() => {}); } catch (e) {}
+  }
+  /* O navegador solta a trava de tela quando a página fica oculta. Ao voltar, pede de novo. */
+  document.addEventListener('visibilitychange', () => { if (exec && document.visibilityState === 'visible') manterTela(); });
   function iniciar() {
     VX.som.ctx();
     escolher();
     exec = { i: 0, etapa: 'prep', rep: 1, ate: 0, ativo: 0, prog: 0, pausado: false, ultimo: performance.now(), cancela: null, trava: null };
     $('#tr-escolha').hidden = true; $('#tr-final').hidden = true; $('#tr-palco').hidden = false;
     $('#tr-pausa').textContent = 'Pausar';
-    try { if (navigator.wakeLock) navigator.wakeLock.request('screen').then(t => { if (exec) exec.trava = t; else t.release(); }).catch(() => {}); } catch (e) {}
+    manterTela();
     entrar(0);
     exec.iv = setInterval(tique, 100);
     $('#tr-palco').scrollIntoView({ block: 'start', behavior: VX.reduzMovimento() ? 'auto' : 'smooth' });

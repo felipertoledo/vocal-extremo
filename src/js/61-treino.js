@@ -86,20 +86,26 @@
     entrar(exec.i + 1);
   }
   function tique() {
-    const agora = performance.now(), dt = agora - exec.ultimo;
+    /* O teto no passo de tempo faz o relógio retomar de onde parou se a tela apagou ou a aba dormiu, em vez de saltar. */
+    const agora = performance.now(), dt = Math.min(agora - exec.ultimo, 1500);
     exec.ultimo = agora;
     if (exec.pausado) return;
     exec.ate -= dt; exec.ativo += dt; exec.prog += dt;
     if (exec.ate <= 0) avancar();
     if (exec) pintar();
   }
+  function manterTela() {
+    try { if (navigator.wakeLock) navigator.wakeLock.request('screen').then(t => { if (exec) exec.trava = t; else t.release(); }).catch(() => {}); } catch (e) {}
+  }
+  /* O navegador solta a trava de tela quando a página fica oculta. Ao voltar, pede de novo. */
+  document.addEventListener('visibilitychange', () => { if (exec && document.visibilityState === 'visible') manterTela(); });
   function iniciar() {
     VX.som.ctx();
     escolher();
     exec = { i: 0, etapa: 'prep', rep: 1, ate: 0, ativo: 0, prog: 0, pausado: false, ultimo: performance.now(), cancela: null, trava: null };
     $('#tr-escolha').hidden = true; $('#tr-final').hidden = true; $('#tr-palco').hidden = false;
     $('#tr-pausa').textContent = 'Pausar';
-    try { if (navigator.wakeLock) navigator.wakeLock.request('screen').then(t => { if (exec) exec.trava = t; else t.release(); }).catch(() => {}); } catch (e) {}
+    manterTela();
     entrar(0);
     exec.iv = setInterval(tique, 100);
     $('#tr-palco').scrollIntoView({ block: 'start', behavior: VX.reduzMovimento() ? 'auto' : 'smooth' });

@@ -44,6 +44,12 @@ Uma página não escuta você. Três coisas compensam isso:
 
 Aulas concluídas, treinos, medidas e anotações ficam salvos neste navegador, sem conta e sem servidor. Para levar ao celular, use *Exportar* no [diário](#diario).
 
+## No celular
+
+- **Instalar.** No menu do navegador, escolha *Adicionar à tela inicial* ou *Instalar aplicativo*. Depois da primeira visita, o curso abre sem internet.
+- **Som.** Os sinais do cronômetro e os modelos sintéticos usam o áudio do navegador. No iPhone eles ficam mudos com a chave de silêncio ligada.
+- **Tela.** Durante o treino guiado a página pede ao aparelho para não apagar a tela. Se ela apagar mesmo assim, o cronômetro continua de onde parou quando você voltar.
+
 @@aula seguranca | Sinais de parada e regras de segurança | 7
 
 ## O semáforo
