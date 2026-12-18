@@ -1,0 +1,392 @@
+[
+  {
+    "n": 1,
+    "grupo": "artigos",
+    "curto": "Aaen et al., 2020",
+    "texto": "Aaen M, McGlashan J, Sadolin C. Laryngostroboscopic exploration of rough vocal effects in singing and their statistical recognizability. J Voice. 2020;34(1):162.e5-162.e14.",
+    "doi": "10.1016/j.jvoice.2017.12.020",
+    "nota": "20 cantores com câmera na laringe. Cada efeito (distortion, growl, rattle, grunt) corresponde a uma estrutura supraglótica diferente vibrando."
+  },
+  {
+    "n": 2,
+    "grupo": "artigos",
+    "curto": "Aaen et al., 2024 (EGG)",
+    "texto": "Aaen M, McGlashan J, Christoph N, Sadolin C. Extreme vocal effects distortion, growl, grunt, rattle, and creaking as measured by electroglottography and acoustics in 32 healthy professional singers. J Voice. 2024;38(3):795.e21-795.e35.",
+    "doi": "10.1016/j.jvoice.2021.11.010",
+    "nota": "32 profissionais. O sinal das pregas vocais não muda na maioria dos efeitos supraglóticos. Voice Handicap Index médio de 5,95."
+  },
+  {
+    "n": 3,
+    "grupo": "artigos",
+    "curto": "Aaen et al., 2024 (14 anos)",
+    "texto": "Aaen M, Sadolin C, White A, Nouraei R, McGlashan J. Extreme vocals: a retrospective longitudinal study of vocal health in 20 professional singers performing and teaching rough vocal effects. J Voice. 2024;38(6):1526.e11-1526.e22.",
+    "doi": "10.1016/j.jvoice.2022.05.002",
+    "nota": "20 cantores reavaliados após 14 anos (2007 a 2021): laringes saudáveis e escores normais."
+  },
+  {
+    "n": 4,
+    "grupo": "artigos",
+    "curto": "Guzman et al., 2019",
+    "texto": "Guzman M, Acevedo K, Leiva F, Ortiz V, Hormazabal N, Quezada C. Aerodynamic characteristics of growl voice and reinforced falsetto in metal singing. J Voice. 2019;33(5):803.e7-803.e13.",
+    "doi": "10.1016/j.jvoice.2018.04.022",
+    "nota": "23 cantores de metal, 16 deles fazendo growl. O growl usou mais fluxo de ar e mais pressão subglótica que a mesma nota limpa, o que os autores interpretam como pregas vocais menos aduzidas."
+  },
+  {
+    "n": 5,
+    "grupo": "artigos",
+    "curto": "Guzman et al., 2013",
+    "texto": "Guzman M, Barros M, Espinoza F, Herrera A, Parra D, Muñoz D, Lloyd A. Laryngoscopic, acoustic, perceptual, and functional assessment of voice in rock singers. Folia Phoniatr Logop. 2013;65(5):248-256.",
+    "doi": "10.1159/000357707",
+    "nota": "21 cantores de rock contra 18 de pop. Laringe alta e compressão supraglótica, sem lesão importante na maioria."
+  },
+  {
+    "n": 6,
+    "grupo": "artigos",
+    "curto": "Caffier et al., 2018",
+    "texto": "Caffier PP, Ibrahim Nasr A, Ropero Rendon MDM, Wienhausen S, Forbes E, Seidner W, Nawka T. Common vocal effects and partial glottal vibration in professional nonclassical singers. J Voice. 2018;32(3):340-346.",
+    "doi": "10.1016/j.jvoice.2017.06.009",
+    "nota": "10 cantores profissionais. O risco de dano depende da constituição individual, do uso, da duração e do grau de hiperfunção."
+  },
+  {
+    "n": 7,
+    "grupo": "artigos",
+    "curto": "Lee et al., 2025",
+    "texto": "Lee Y, Tanaka M, Kato H, Nakagawa T, Ishikawa S, Kaburagi T. Analysis and categorization of various types of vocal distortion in rock, metal, pop styles, and throat singing observed by high-speed digital imaging. J Voice. 2025 (publicado on-line em 8 de janeiro).",
+    "doi": "10.1016/j.jvoice.2024.11.041",
+    "nota": "Filmagem a mais de 8 mil quadros por segundo em 6 cantores. Duas famílias de distorção: periódica (supraglote modulando o jato glótico) e aperiódica (pregas vocais em oscilação caótica)."
+  },
+  {
+    "n": 8,
+    "grupo": "artigos",
+    "curto": "Borch et al., 2004",
+    "texto": "Borch DZ, Sundberg J, Lindestad PA, Thalén M. Vocal fold vibration and voice source aperiodicity in 'dist' tones: a study of a timbral ornament in rock singing. Logoped Phoniatr Vocol. 2004;29(4):147-153.",
+    "doi": "10.1080/14015430410016073",
+    "nota": "Um cantor de rock. Pressão subglótica de 20 a 43 cmH2O. A mucosa supraglótica obstrui parte dos pulsos das pregas vocais."
+  },
+  {
+    "n": 9,
+    "grupo": "artigos",
+    "curto": "Lindestad et al., 2001",
+    "texto": "Lindestad PA, Södersten M, Merker B, Granqvist S. Voice source characteristics in Mongolian \"throat singing\" studied with high-speed imaging technique, acoustic spectra, and inverse filtering. J Voice. 2001;15(1):78-85.",
+    "doi": "10.1016/S0892-1997(01)00008-X",
+    "nota": "No kargyraa, as pregas vestibulares vibram na metade da frequência das pregas vocais e geram subharmônicos."
+  },
+  {
+    "n": 10,
+    "grupo": "artigos",
+    "curto": "Bailly et al., 2010",
+    "texto": "Bailly L, Henrich N, Pelorson X. Vocal fold and ventricular fold vibration in period-doubling phonation: physiological description and aerodynamic modeling. J Acoust Soc Am. 2010;127(5):3212-3222.",
+    "doi": "10.1121/1.3365220",
+    "nota": "Dobra de período no canto sardo a tenore: pregas vocais e vestibulares vibrando juntas."
+  },
+  {
+    "n": 11,
+    "grupo": "artigos",
+    "curto": "Bailly et al., 2014",
+    "texto": "Bailly L, Bernardoni NH, Müller F, Rohlfs AK, Hess M. Ventricular-fold dynamics in human phonation. J Speech Lang Hear Res. 2014;57(4):1219-1242.",
+    "doi": "10.1044/2014_JSLHR-S-12-0418",
+    "nota": "As pregas vestibulares se movem em grito, growl e canto de garganta. A oscilação pode ser sustentada pelo acoplamento aerodinâmico com as pregas vocais."
+  },
+  {
+    "n": 12,
+    "grupo": "artigos",
+    "curto": "Traser et al., 2026",
+    "texto": "Traser L, Priegnitz D, Stritt F, Fischer J, Bock M, Herzel H, Mürbe D, Richter B, Echternach M, Fleischer M. Vocal tract configuration and acoustic transfer characteristics in mechanisms of extreme vocal styles: a pilot study. J Acoust Soc Am. 2026;160(2):1733-1744.",
+    "doi": "10.1121/10.0044898",
+    "nota": "Ressonância 3D em um cantor. O growl usa laringe baixa e língua retraída. O rattle usa constrição faríngea."
+  },
+  {
+    "n": 13,
+    "grupo": "artigos",
+    "curto": "Aaen et al., 2024 (timbre)",
+    "texto": "Aaen M, McGlashan J, Christoph N, Sadolin C. Deconstructing timbre into 5 physiological parameters: vocal mode, amount of metal, degree of density, size of larynx, and sound coloring. J Voice. 2024;38(3):798.e21-798.e37.",
+    "doi": "10.1016/j.jvoice.2021.11.013",
+    "nota": "21 cantores. Escurecer o som envolveu aumentar o espaço do trato vocal, com laringe mais baixa e seios piriformes mais abertos."
+  },
+  {
+    "n": 14,
+    "grupo": "artigos",
+    "curto": "Unterhofer et al., 2025",
+    "texto": "Unterhofer C, Marscheider J, Auer S, Jeleff-Wölfler O, Graf S. Prevalence of dysphonia in metal singers and the impact of vocal education: a subjective analysis. J Voice. 2025;39(3):853.e21-853.e31.",
+    "doi": "10.1016/j.jvoice.2022.12.004",
+    "nota": "Questionário com 74 cantores de metal: 12,2% com índice de desvantagem vocal elevado."
+  },
+  {
+    "n": 15,
+    "grupo": "artigos",
+    "curto": "Güths et al., 2024",
+    "texto": "Güths RC, Rolim MRP, Coelho A. Glottal voice distortions: nasolaryngoscopic and spectral analysis of anatomophysiologic changes in singing voice. J Voice. 2024;38(1):31-39.",
+    "doi": "10.1016/j.jvoice.2021.07.018",
+    "nota": "Estudo brasileiro sobre os chamados drives vocais de origem glótica."
+  },
+  {
+    "n": 16,
+    "grupo": "artigos",
+    "curto": "Titze, 2006",
+    "texto": "Titze IR. Voice training and therapy with a semi-occluded vocal tract: rationale and scientific underpinnings. J Speech Lang Hear Res. 2006;49(2):448-459.",
+    "doi": "10.1044/1092-4388(2006/035)",
+    "nota": "Simulação: a semioclusão na boca aumenta a interação entre fonte e trato e torna a voz mais econômica em colisão de tecido."
+  },
+  {
+    "n": 17,
+    "grupo": "artigos",
+    "curto": "Pozzali et al., 2024",
+    "texto": "Pozzali I, Pizzorni N, Ruggeri A, Schindler A, Dal Farra F. Effectiveness of semi-occluded vocal tract exercises (SOVTEs) in patients with dysphonia: a systematic review and meta-analysis. J Voice. 2024;38(1):245.e17-245.e35.",
+    "doi": "10.1016/j.jvoice.2021.06.009",
+    "nota": "Oito estudos, evidência de qualidade muito baixa. Tendência favorável, sem superioridade clara sobre outras terapias."
+  },
+  {
+    "n": 18,
+    "grupo": "artigos",
+    "curto": "Alves et al., 2019",
+    "texto": "Alves M, Krüger E, Pillay B, van Lierde K, van der Linde J. The effect of hydration on voice quality in adults: a systematic review. J Voice. 2019;33(1):125.e13-125.e28.",
+    "doi": "10.1016/j.jvoice.2017.10.001",
+    "nota": "Desidratação piora as medidas acústicas. Água, vapor e nebulização com solução isotônica ajudam. Cafeína não pareceu prejudicar."
+  },
+  {
+    "n": 19,
+    "grupo": "artigos",
+    "curto": "Leydon et al., 2010",
+    "texto": "Leydon C, Wroblewski M, Eichorn N, Sivasankar M. A meta-analysis of outcomes of hydration intervention on phonation threshold pressure. J Voice. 2010;24(6):637-643.",
+    "doi": "10.1016/j.jvoice.2009.06.001",
+    "nota": "Tendência de a hidratação reduzir a pressão limiar de fonação, sem significância estatística e com muita variação entre estudos."
+  },
+  {
+    "n": 20,
+    "grupo": "artigos",
+    "curto": "Tavaluc e Tan-Geller, 2019",
+    "texto": "Tavaluc R, Tan-Geller M. Reinke's edema. Otolaryngol Clin North Am. 2019;52(4):627-635.",
+    "doi": "10.1016/j.otc.2019.03.006",
+    "nota": "O tabaco é o principal fator de risco do edema de Reinke. Abuso vocal e refluxo contribuem."
+  },
+  {
+    "n": 21,
+    "grupo": "artigos",
+    "curto": "Abaza et al., 2007",
+    "texto": "Abaza MM, Levy S, Hawkshaw MJ, Sataloff RT. Effects of medications on the voice. Otolaryngol Clin North Am. 2007;40(5):1081-1090.",
+    "doi": "10.1016/j.otc.2007.05.010",
+    "nota": "Revisão dos efeitos de medicamentos sobre a voz em profissionais."
+  },
+  {
+    "n": 22,
+    "grupo": "artigos",
+    "curto": "Tang et al., 2016",
+    "texto": "Tang CG, Askin G, Christos PJ, Sulica L. Vocal fold varices and risk of hemorrhage. Laryngoscope. 2016;126(5):1163-1168.",
+    "doi": "10.1002/lary.25727",
+    "nota": "513 profissionais da voz. Varizes aumentam em cerca de dez vezes a taxa de hemorragia, que no geral é baixa."
+  },
+  {
+    "n": 23,
+    "grupo": "artigos",
+    "curto": "Paknezhad et al., 2021",
+    "texto": "Paknezhad H, Pasick LJ, Sataloff RT. Prevalence and long-term consequences of vocal fold hemorrhage in patients who underwent microscopic laryngeal surgery or type I thyroplasty. J Voice. 2021;35(1):143-150.",
+    "doi": "10.1016/j.jvoice.2019.07.012",
+    "nota": "Em pacientes operados, a hemorragia de prega vocal se associou a fonotrauma e a infecção de vias aéreas superiores."
+  },
+  {
+    "n": 24,
+    "grupo": "artigos",
+    "curto": "Gamboa et al., 1995",
+    "texto": "Gamboa FJ, Nieto A, del Palacio AJ, Rivera T, Cobeta I. Índice s/z en defectos del cierre glótico. Acta Otorrinolaringol Esp. 1995;46(1):45-48. PMID 7734164.",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/7734164/",
+    "nota": "Relação s/z perto de 1,0 em pessoas sem queixa e acima de 1,4 quando há defeito de fechamento glótico."
+  },
+  {
+    "n": 25,
+    "grupo": "artigos",
+    "curto": "Stachler et al., 2018",
+    "texto": "Stachler RJ, Francis DO, Schwartz SR, et al. Clinical practice guideline: hoarseness (dysphonia) (update). Otolaryngol Head Neck Surg. 2018;158(1 suppl):S1-S42.",
+    "doi": "10.1177/0194599817751030",
+    "nota": "Laringoscopia quando a disfonia não melhora em 4 semanas, ou antes se houver suspeita de causa grave. Avaliação acelerada para tabagistas e profissionais da voz."
+  },
+  {
+    "n": 26,
+    "grupo": "artigos",
+    "curto": "Dehqan et al., 2010",
+    "texto": "Dehqan A, Ansari H, Bakhtiar M. Objective voice analysis of Iranian speakers with normal voices. J Voice. 2010;24(2):161-167.",
+    "doi": "10.1016/j.jvoice.2008.07.005",
+    "nota": "90 adultos sem queixa vocal: tempo máximo de fonação médio de 26,3 s em homens e 18,6 s em mulheres."
+  },
+  {
+    "n": 27,
+    "grupo": "clinica",
+    "curto": "Bastian, 2016",
+    "texto": "Bastian RW. Swelling checks to detect vibratory (overuse) injury to the surface tissue (mucosa) of the vocal cords. Laryngopedia, 2016.",
+    "url": "https://laryngopedia.com/swelling-checks-to-detect-vocal-cord-injury/",
+    "nota": "O protocolo dos dois testes de agudo suave usados na autoavaliação diária."
+  },
+  {
+    "n": 28,
+    "grupo": "clinica",
+    "curto": "University of Utah Health, 2024",
+    "texto": "University of Utah Health. Research reveals how heavy metal singers scream and squeal. 31 de maio de 2024.",
+    "url": "https://healthcare.utah.edu/newsroom/news/2024/05/research-reveals-how-heavy-metal-singers-scream-and-squeal",
+    "nota": "Comunicado da universidade sobre o estudo com Will Ramos: laringoscopia, eletromiografia e ressonância dinâmica."
+  },
+  {
+    "n": 29,
+    "grupo": "clinica",
+    "curto": "The Scientist, 2025",
+    "texto": "The Scientist. Metal vocalists scream for science. Dezembro de 2025.",
+    "url": "https://www.the-scientist.com/metal-vocalists-scream-for-science-73615",
+    "nota": "Entrevista com Amanda Stark sobre o estudo-piloto e a expansão para outros vocalistas."
+  },
+  {
+    "n": 30,
+    "grupo": "clinica",
+    "curto": "Science Friday, 2025",
+    "texto": "Science Friday. Meet the death metal singers changing vocal health research. 24 de abril de 2025.",
+    "url": "https://www.sciencefriday.com/articles/death-metal-singers-vocal-research/",
+    "nota": "Reportagem sobre a ampliação do estudo de Utah para outros vocalistas de metal."
+  },
+  {
+    "n": 31,
+    "grupo": "clinica",
+    "curto": "Science Friday (áudio), 2025",
+    "texto": "Science Friday. How death metal singers make their screams (segmento de rádio com Mark Garrett e Amanda Stark). 2025.",
+    "url": "https://www.sciencefriday.com/segments/death-metal-vocal-research/",
+    "nota": "Mark Garrett demonstra o false cord e explica por que ele é um bom ponto de partida."
+  },
+  {
+    "n": 32,
+    "grupo": "clinica",
+    "curto": "NPR, 2025",
+    "texto": "NPR. Death metal's brutal growl may hold clues to healing damaged voices. 28 de dezembro de 2025.",
+    "url": "https://www.npr.org/2025/12/28/nx-s1-5606915/death-metals-brutal-growl-may-hold-clues-to-healing-damaged-voices",
+    "nota": "Stark descreve que a vibração das pregas vocais não é o centro desse estilo de canto."
+  },
+  {
+    "n": 33,
+    "grupo": "clinica",
+    "curto": "Complete Vocal Institute",
+    "texto": "Complete Vocal Institute. Levels of the vocal tract.",
+    "url": "https://completevocalinstitute.com/levels-of-the-vocal-tract/",
+    "nota": "Os níveis do trato vocal em que cada efeito é produzido, segundo a Complete Vocal Technique."
+  },
+  {
+    "n": 34,
+    "grupo": "clinica",
+    "curto": "Música Popular em Revista",
+    "texto": "Termos utilizados por cantores para identificar distorções vocais intencionais no Brasil. Música Popular em Revista, Unicamp.",
+    "url": "https://econtents.bc.unicamp.br/inpec/index.php/muspop/article/download/13165/8571/25608",
+    "nota": "Questionário de 2017. Termos mais citados: drive, growl, gutural, creaky, voz rasgada e scream. Autoria e ano completos na página do artigo."
+  },
+  {
+    "n": 35,
+    "grupo": "clinica",
+    "curto": "The Charismatic Voice",
+    "texto": "The Charismatic Voice. Patient zero: Will Ramos.",
+    "url": "https://thecharismaticvoice.com/patient-zero-will-ramos/",
+    "nota": "Relato de Elizabeth Zharoff sobre as duas visitas ao laboratório, em 2022 e 2024, com os documentários."
+  },
+  {
+    "n": 36,
+    "grupo": "clinica",
+    "curto": "Bonedo, 2024",
+    "texto": "Bonedo. Die Wissenschaft hinter Metal Vocals: Will Ramos und The Charismatic Voice erforschen gutturalen Gesang.",
+    "url": "https://www.bonedo.de/artikel/die-wissenschaft-hinter-metal-vocals-will-ramos-und-the-charismatic-voice-erforschen-gutturalen-gesang/",
+    "nota": "Resumo em texto, em alemão, do que os dois documentários mostram."
+  },
+  {
+    "n": 49,
+    "grupo": "clinica",
+    "curto": "Laryngopedia, false cord",
+    "texto": "Laryngopedia. False cord phonation.",
+    "url": "https://laryngopedia.com/?p=4480",
+    "nota": "Imagens de laringoscopia das pregas vestibulares vibrando."
+  },
+  {
+    "n": 37,
+    "grupo": "vocalistas",
+    "curto": "Loudwire, Will Ramos",
+    "texto": "Loudwire. How Lorna Shore's Will Ramos learned to scream.",
+    "url": "https://loudwire.com/how-lorna-shore-will-ramos-learned-scream/",
+    "nota": "Aprendeu imitando. Usa canto de garganta tuvano no aquecimento."
+  },
+  {
+    "n": 38,
+    "grupo": "vocalistas",
+    "curto": "V13, Will Ramos",
+    "texto": "V13. Talking vocal techniques and protecting your voice on the road with Lorna Shore vocalist Will Ramos.",
+    "url": "https://v13.net/?p=132119",
+    "nota": "Rotina de aquecimento e cuidado em turnê."
+  },
+  {
+    "n": 39,
+    "grupo": "vocalistas",
+    "curto": "MTV News, Melissa Cross",
+    "texto": "MTV News. Best job ever: 'extreme vocals instructor' helps screamers preserve their pipes.",
+    "url": "https://www.mtv.com/news/5no7f5/best-job-ever-extreme-vocals-instructor-helps-screamers-preserve-their-pipes",
+    "nota": "Perfil da professora que sistematizou o ensino do grito nos anos 2000."
+  },
+  {
+    "n": 40,
+    "grupo": "vocalistas",
+    "curto": "Alternative Press, Melissa Cross",
+    "texto": "Alternative Press. 9 vocal tips legendary vocal coach Melissa Cross wants you to know.",
+    "url": "https://www.altpress.com/?p=37583",
+    "nota": "Cita Mitch Lucker entre os alunos que precisaram recuperar a voz."
+  },
+  {
+    "n": 41,
+    "grupo": "vocalistas",
+    "curto": "Eternal Terror, Max Cavalera",
+    "texto": "Eternal Terror. Max Cavalera (Soulfly): it's like going in a trance. 2010.",
+    "url": "https://eternal-terror.com/2010/07/08/max-cavalera-soulfly-its-like-going-in-a-trance/",
+    "nota": "Max diz que não usa técnica consciente e que já perdeu a voz em turnê."
+  },
+  {
+    "n": 42,
+    "grupo": "vocalistas",
+    "curto": "Chaoszine, Max Cavalera",
+    "texto": "Chaoszine. \"Tom G. Warrior's vocal style has probably influenced me the most\": Max Cavalera reveals his story as a metal frontman. 2025.",
+    "url": "https://chaoszine.net/tom-g-warriors-vocal-style-has-probably-influenced-me-the-most-max-cavalera-reveals-his-story-as-a-metal-frontman"
+  },
+  {
+    "n": 43,
+    "grupo": "vocalistas",
+    "curto": "Kerrang, Jamey Jasta",
+    "texto": "Kerrang. Hatebreed's Jamey Jasta answers your questions.",
+    "url": "https://kerrang.com/kid-rock-watched-us-fight-each-other-hatebreeds-jamey-jasta-answers-your-questions",
+    "nota": "Jasta conta que passou por vários professores e que faz aquecimento e desaquecimento."
+  },
+  {
+    "n": 44,
+    "grupo": "vocalistas",
+    "curto": "The Metal Den, Derrick Green",
+    "texto": "The Metal Den. Rocket interviews Derrick Green of Sepultura.",
+    "url": "https://themetalden.com/?p=40644",
+    "nota": "Sem álcool antes do show e aquecimento vocal."
+  },
+  {
+    "n": 45,
+    "grupo": "vocalistas",
+    "curto": "Blabbermouth, Derrick Green",
+    "texto": "Blabbermouth. Derrick Green says Sepultura 'started to develop a little bit more of their own personality' on 'Arise'. 2018.",
+    "url": "https://blabbermouth.net/news/derrick-green-says-sepultura-started-to-develop-a-little-bit-more-of-their-own-personality-on-arise",
+    "nota": "O professor de coral dele destacava a voz de baixo-barítono."
+  },
+  {
+    "n": 46,
+    "grupo": "vocalistas",
+    "curto": "Revolver, Mitch Lucker",
+    "texto": "Revolver. Suicide Silence's Mitch Lucker: reckless past, OCD, going apeshit onstage.",
+    "url": "https://www.revolvermag.com/music/suicide-silences-mitch-lucker-reckless-past-ocd-going-apeshit-onstage",
+    "nota": "A banda dispensou o segundo vocalista porque Mitch fazia agudos e graves."
+  },
+  {
+    "n": 47,
+    "grupo": "vocalistas",
+    "curto": "Louder, Mitch Lucker",
+    "texto": "Louder. Suicide Silence's Mitch Lucker: the life and death of a deathcore icon.",
+    "url": "https://www.loudersound.com/features/mitch-lucker-suicide-silence-life-and-death"
+  },
+  {
+    "n": 48,
+    "grupo": "vocalistas",
+    "curto": "Viva, João Gordo",
+    "texto": "Viva. João Gordo volta ao Rock in Rio.",
+    "url": "https://viva.com.br/cultura-e-lazer/joao-gordo-volta-ao-rock-in-rio-entrei-na-3-idade-com-o-pe-na-porta.html",
+    "nota": "À frente do Ratos de Porão desde 1983."
+  }
+]

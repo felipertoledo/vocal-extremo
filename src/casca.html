@@ -1,0 +1,283 @@
+<div class="topo">
+  <a class="marca" href="#inicio">Vocal Extremo</a>
+  <button class="btn btn-fino" type="button" id="abre-trilho" aria-controls="trilho" aria-expanded="false">Aulas e ferramentas</button>
+</div>
+<div class="app">
+<nav class="trilho" id="trilho" aria-label="Aulas e ferramentas">
+  <a class="marca" href="#inicio">Vocal Extremo<small>do zero ao palco</small></a>
+  <div class="prog" aria-hidden="true"><i id="prog-barra"></i></div>
+  <p class="prog-t" id="prog-txt">0 de <!--N_AULAS--> aulas concluídas</p>
+  <p class="nav-g">Prática</p>
+  <ul class="nav-l">
+    <li><a href="#inicio">Início</a></li>
+    <li><a href="#treino">Treino guiado</a></li>
+    <li><a href="#checagem">Checagem vocal</a></li>
+    <li><a href="#diario">Diário de treino</a></li>
+  </ul>
+  <p class="nav-g">Ferramentas</p>
+  <ul class="nav-l">
+    <li><a href="#respiracao">Respiração guiada</a></li>
+    <li><a href="#cronometro">Cronômetro de fonação</a></li>
+    <li><a href="#metronomo">Metrônomo de sílabas</a></li>
+    <li><a href="#laringe">Laringe interativa</a></li>
+    <li><a href="#laboratorio">Laboratório de timbre</a></li>
+    <li><a href="#microfone">Espelho de voz</a></li>
+  </ul>
+  <p class="nav-g">Aulas</p>
+  <!--NAV-->
+  <p class="nav-g">Consulta</p>
+  <ul class="nav-l">
+    <li><a href="#escuta">Escuta guiada e vídeos</a></li>
+    <li><a href="#glossario">Glossário</a></li>
+    <li><a href="#referencias">Referências</a></li>
+  </ul>
+  <p class="salvo" id="salvo-txt">Progresso e diário ficam salvos neste navegador. Para levar a outro aparelho, use Exportar no diário.</p>
+</nav>
+
+<main id="conteudo">
+
+<section class="view ativa" id="inicio">
+  <div class="capa">
+    <p class="olho">Curso interativo · <!--N_AULAS--> aulas · 12 semanas de treino</p>
+    <h1>Vocal extremo<br><em>sem destruir a laringe</em></h1>
+    <p>Como a distorção é produzida, como achar cada som e como treinar sem se machucar. Do berro de Ratos de Porão e Hatebreed aos guturais de Sepultura, Suicide Silence, Lorna Shore e Slaughter to Prevail. Cada afirmação traz um selo que diz se aquilo foi medido em laboratório ou se é conhecimento de ofício.</p>
+    <div class="linha">
+      <a class="btn btn-forte" href="#aula-como-usar" id="continuar">Começar pela primeira aula</a>
+      <a class="btn" href="#treino">Treino guiado</a>
+      <a class="btn" href="#checagem">Checagem vocal</a>
+    </div>
+  </div>
+  <div class="blocos">
+    <div class="painel"><h2>Onde você está</h2><p class="kpi txt" id="hj-fase">Fase 1</p><p id="hj-txt">O plano começa a contar no dia do seu primeiro treino guiado.</p></div>
+    <div class="painel"><h2>Últimos 7 dias</h2><p class="kpi"><span id="kpi-min">0</span><small>min de treino</small></p><p id="kpi-dias">Nenhum treino registrado ainda.</p></div>
+    <div class="painel"><h2>Aulas</h2><p class="kpi"><span id="kpi-aulas">0</span><small>de <!--N_AULAS--> concluídas</small></p><p id="kpi-prox">Comece pelo módulo 0.</p></div>
+  </div>
+
+  <h2 class="sec-t">Cinco regras que valem mais que qualquer técnica</h2>
+  <ol class="regras">
+    <li><span><strong>Doeu, parou.</strong> Distorção bem feita não dói, não arranha e não deixa rouco. Dor é sinal de parada, nunca de progresso.</span></li>
+    <li><span><strong>Aprenda em volume de conversa.</strong> O som nasce da posição das estruturas, não da força. O volume quem faz é o microfone.</span></li>
+    <li><span><strong>Doses curtas.</strong> No começo, no máximo três minutos de som distorcido por dia, em blocos de poucos segundos. O tecido se adapta devagar.</span></li>
+    <li><span><strong>A voz limpa é o termômetro.</strong> Depois do treino, sua fala e seu agudo suave têm de estar iguais a antes.</span></li>
+    <li><span><strong>Nunca treine doente da garganta.</strong> Gripe, laringite ou rouquidão pedem descanso, não insistência.</span></li>
+  </ol>
+
+  <h2 class="sec-t">Módulos</h2>
+  <div class="mods">
+<!--MODULOS-->
+  </div>
+
+  <h2 class="sec-t">Os quatro selos de certeza</h2>
+  <ul class="selos">
+    <li><span class="ev ev-lab">LAB</span> Medido em laboratório: câmera na laringe, eletroglotografia, aerodinâmica ou ressonância magnética.</li>
+    <li><span class="ev ev-clin">CLÍNICA</span> Evidência clínica: revisão sistemática, diretriz ou estudo com pacientes.</li>
+    <li><span class="ev ev-oficio">OFÍCIO</span> Consenso de professores e vocalistas. Funciona na prática, mas ninguém mediu.</li>
+    <li><span class="ev ev-ouvido">OUVIDO</span> Leitura de ouvido de como um vocalista soa. Pode estar errada.</li>
+  </ul>
+</section>
+
+<!--AULAS-->
+
+<section class="view" id="treino">
+  <header class="fer-h"><p class="olho">Prática</p><h1>Treino guiado</h1>
+    <p>Escolha a fase do plano e a sessão do dia. O roteiro conduz aquecimento, respiração, técnica e desaquecimento, com cronômetro e sinal sonoro em cada repetição. Faça a <a href="#checagem">checagem vocal</a> antes de começar.</p></header>
+  <div class="fer">
+    <div class="painel" id="tr-escolha">
+      <div class="linha"><span class="rot">Fase</span><div class="seg" id="tr-fases" role="group" aria-label="Fase do plano"></div></div>
+      <div class="linha" style="margin-top:12px"><span class="rot">Sessão</span><div class="seg" id="tr-sessoes" role="group" aria-label="Sessão"></div></div>
+      <p id="tr-resumo" style="margin:14px 0"></p>
+      <div class="linha">
+        <button class="btn btn-forte" type="button" id="tr-iniciar">Começar a sessão</button>
+        <label class="fraco" id="tr-voz-l" hidden><input type="checkbox" id="tr-voz"> Ler as instruções em voz alta</label>
+        <label class="campo" id="voz-campo" hidden>Voz<select id="voz-sel"></select></label>
+      </div>
+    </div>
+    <div class="dupla">
+      <div class="painel" id="tr-palco" hidden>
+        <p class="rot" id="tr-bloco"></p>
+        <h2 class="passo-t" id="tr-titulo"></h2>
+        <p class="passo-d" id="tr-desc"></p>
+        <div class="relogio" id="tr-relogio" aria-live="off">0:00</div>
+        <p class="rot" id="tr-rep" style="margin:6px 0 12px"></p>
+        <div class="barra" aria-hidden="true"><i id="tr-barra"></i></div>
+        <div class="linha" style="margin-top:16px">
+          <button class="btn" type="button" id="tr-pausa">Pausar</button>
+          <button class="btn" type="button" id="tr-pula">Pular passo</button>
+          <button class="btn" type="button" id="tr-fim">Encerrar sessão</button>
+        </div>
+      </div>
+      <div class="painel"><h3>Roteiro</h3><ol class="lista-passos" id="tr-lista"></ol></div>
+    </div>
+    <div class="painel" id="tr-final" hidden>
+      <h3>Como ficou a voz?</h3>
+      <div id="tr-final-form"></div>
+      <div class="semaforo" id="tr-final-res" hidden><b></b><div><strong></strong><p></p></div></div>
+      <div class="linha" style="margin-top:14px"><button class="btn btn-forte" type="button" id="tr-salvar">Salvar no diário</button></div>
+    </div>
+  </div>
+</section>
+
+<section class="view" id="checagem">
+  <header class="fer-h"><p class="olho">Prática</p><h1>Checagem vocal</h1>
+    <p>Meio minuto antes de treinar decide se hoje é dia de distorção, de voz limpa leve ou de descanso. Depois do treino, a mesma checagem mostra se a dose foi adequada. O critério está explicado na aula <a href="#aula-alarme">Autoavaliação diária e sinais de alarme</a>.</p></header>
+  <div class="fer">
+    <div class="painel">
+      <div class="seg" id="ck-modo" role="group" aria-label="Momento da checagem"><button type="button" data-v="antes" aria-pressed="true">Antes do treino</button><button type="button" data-v="depois" aria-pressed="false">Depois do treino</button></div>
+      <div id="ck-form"></div>
+    </div>
+    <div class="semaforo" id="ck-res"><b></b><div><strong>Responda às perguntas</strong><p>O resultado aparece aqui.</p></div></div>
+    <div class="linha"><button class="btn btn-forte" type="button" id="ck-salvar" disabled>Salvar no diário de hoje</button></div>
+  </div>
+</section>
+
+<section class="view" id="diario">
+  <header class="fer-h"><p class="olho">Prática</p><h1>Diário de treino</h1>
+    <p>Minutos treinados, checagens, medidas de fonação e anotações, dia a dia. A tendência importa mais que o número de um dia isolado.</p></header>
+  <div class="fer">
+    <div class="blocos" style="margin:0">
+      <div class="painel"><h3>Últimos 7 dias</h3><p class="kpi"><span id="di-min7">0</span><small>min</small></p></div>
+      <div class="painel"><h3>Sequência</h3><p class="kpi"><span id="di-seq">0</span><small id="di-seq-u">dias seguidos</small></p></div>
+      <div class="painel"><h3>Total</h3><p class="kpi"><span id="di-total">0</span><small>min desde o início</small></p></div>
+    </div>
+    <div class="painel"><h3>Minutos por dia, últimas duas semanas</h3><svg class="grafico" id="di-graf" viewBox="0 0 700 170" role="img" aria-label="Minutos de treino por dia nas últimas duas semanas"></svg></div>
+    <div class="painel">
+      <label class="campo">Anotação de hoje<textarea id="di-nota" placeholder="O que funcionou, o que travou, como a voz ficou."></textarea></label>
+      <div class="linha" style="margin-top:10px"><button class="btn" type="button" id="di-nota-salvar">Salvar anotação</button></div>
+    </div>
+    <div class="painel"><h3>Registros</h3><div id="di-lista"><p class="fraco">Nada registrado ainda. O diário se preenche quando você conclui um treino guiado, salva uma checagem ou uma medida.</p></div></div>
+    <div class="painel">
+      <h3>Levar para outro aparelho</h3>
+      <p>Os dados ficam só neste navegador. Exporte um arquivo para guardar ou para importar no celular.</p>
+      <div class="linha"><button class="btn" type="button" id="di-exportar">Exportar diário</button>
+        <label class="btn">Importar arquivo<input type="file" id="di-importar" accept="application/json,.json" hidden></label>
+        <button class="btn" type="button" id="di-apagar">Apagar tudo</button></div>
+      <textarea id="di-texto" class="num" style="width:100%;min-height:120px;margin-top:12px;background:var(--fundo);border:1px solid var(--linha);border-radius:4px;padding:10px;font-size:12px" hidden aria-label="Conteúdo exportado do diário"></textarea>
+    </div>
+  </div>
+</section>
+
+<section class="view" id="respiracao">
+  <header class="fer-h"><p class="olho">Ferramenta</p><h1>Respiração guiada</h1>
+    <p>Siga o desenho: ele expande na inspiração e esvazia na saída do ar. A teoria está em <a href="#aula-apoio">Pressão, fluxo e apoio</a> e os exercícios em <a href="#aula-resp-exercicios">Exercícios de respiração</a>.</p></header>
+  <div class="fer">
+    <div class="painel"><div class="seg" id="re-padroes" role="group" aria-label="Padrão de respiração"></div><p id="re-desc" style="margin:12px 0 0"></p></div>
+    <div class="dupla">
+      <div class="painel pulmao"><svg viewBox="0 0 300 270" role="img" aria-label="Caixa torácica que expande e esvazia no ritmo do exercício" id="re-svg"></svg></div>
+      <div class="painel">
+        <p class="rot" id="re-ciclo">Pronto</p>
+        <h2 class="passo-t" id="re-fase">Aperte começar</h2>
+        <div class="relogio" id="re-cont">0</div>
+        <div class="linha" style="margin-top:16px"><button class="btn btn-forte" type="button" id="re-iniciar">Começar</button></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="view" id="cronometro">
+  <header class="fer-h"><p class="olho">Ferramenta</p><h1>Cronômetro de fonação</h1>
+    <p>Três medidas simples para acompanhar a eficiência da sua voz ao longo das semanas: o tempo máximo de fonação em /a/ e a relação entre /s/ e /z/. O protocolo e a interpretação estão em <a href="#aula-medidas">Medidas de acompanhamento</a>.</p></header>
+  <div class="fer">
+    <div class="trio" id="cr-cartoes"></div>
+    <div class="painel">
+      <h3>Resultado de hoje</h3>
+      <p id="cr-res">Faça três tentativas de cada som. Vale a melhor.</p>
+      <div class="linha"><button class="btn btn-forte" type="button" id="cr-salvar" disabled>Salvar no diário</button><button class="btn" type="button" id="cr-zerar">Zerar tentativas</button></div>
+    </div>
+    <div class="painel"><h3>Histórico</h3><svg class="grafico" id="cr-graf" viewBox="0 0 700 170" role="img" aria-label="Histórico do tempo máximo de fonação"></svg><p class="fraco" id="cr-hist">Sem medidas salvas ainda.</p></div>
+  </div>
+</section>
+
+<section class="view" id="metronomo">
+  <header class="fer-h"><p class="olho">Ferramenta</p><h1>Metrônomo de sílabas</h1>
+    <p>Para treinar ataque, corte e dicção no tempo. Comece devagar, com som limpo falado. Só coloque distorção quando o ritmo estiver fácil. Os exercícios estão em <a href="#aula-diccao">Vogais, consoantes e letra em português</a>.</p></header>
+  <div class="fer">
+    <div class="painel">
+      <label class="campo"><span>Andamento: <strong class="num" id="me-bpm-n" style="font-size:18px;color:var(--tinta)">100</strong> bpm</span><input type="range" id="me-bpm" min="60" max="220" step="2" value="100"></label>
+      <div class="linha" style="margin-top:14px"><span class="rot">Subdivisão</span><div class="seg" id="me-sub" role="group" aria-label="Subdivisão"></div></div>
+      <div class="linha" style="margin-top:12px"><span class="rot">Sílabas</span><div class="seg" id="me-pad" role="group" aria-label="Padrão de sílabas"></div></div>
+    </div>
+    <div class="painel">
+      <div class="beat" id="me-beat" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+      <p class="silabas" id="me-sil"></p>
+      <p id="me-dica"></p>
+      <div class="linha" style="margin-top:14px"><button class="btn btn-forte" type="button" id="me-iniciar">Ligar metrônomo</button></div>
+    </div>
+  </div>
+</section>
+
+<section class="view" id="laringe">
+  <header class="fer-h"><p class="olho">Ferramenta</p><h1>Laringe interativa</h1>
+    <p>A laringe vista de cima, como numa laringoscopia, em câmera lenta. Escolha um som para ver qual estrutura vibra e ouvir um modelo sintético da fonte. A explicação completa está em <a href="#aula-laringe">A laringe por dentro</a>.</p></header>
+  <div class="w" data-w="laringe" data-arg=""></div>
+</section>
+
+<section class="view" id="laboratorio">
+  <header class="fer-h"><p class="olho">Ferramenta</p><h1>Laboratório de timbre</h1>
+    <p>Um modelo de fonte e filtro. Mantenha a mesma fonte e troque só o formato do trato vocal: o som fica mais grave ou mais agudo sem que a fonte mude. A teoria está em <a href="#aula-timbre">O filtro: por que grave não é nota</a>.</p></header>
+  <div class="w" data-w="lab" data-arg=""></div>
+</section>
+
+<section class="view" id="microfone">
+  <header class="fer-h"><p class="olho">Ferramenta</p><h1>Espelho de voz</h1>
+    <p>Um espectrograma do seu som. Com o microfone ligado ele corre em tempo real. Se o microfone não estiver disponível, grave no celular e analise o arquivo. Nada é enviado: o áudio é processado só neste aparelho.</p></header>
+  <div class="fer">
+    <div class="painel">
+      <div class="linha">
+        <button class="btn btn-forte" type="button" id="mi-ligar">Ligar microfone</button>
+        <label class="btn">Analisar uma gravação<input type="file" id="mi-arquivo" accept="audio/*" hidden></label>
+        <span class="fraco" id="mi-estado">Microfone desligado.</span>
+      </div>
+    </div>
+    <div class="painel">
+      <canvas class="tela" id="mi-tela" width="900" height="320" role="img" aria-label="Espectrograma: tempo na horizontal, frequência de 0 a 6 quilohertz na vertical"></canvas>
+      <div class="linha" style="margin-top:12px;gap:22px">
+        <div><p class="rot">Nível</p><p class="leitura"><span id="mi-db">–</span> dB</p></div>
+        <div><p class="rot">Som contínuo</p><p class="leitura"><span id="mi-tempo">0,0</span> s</p></div>
+        <div style="flex:1;min-width:160px"><p class="rot">Medidor</p><div class="barra" style="margin-top:10px"><i id="mi-nivel"></i></div></div>
+      </div>
+    </div>
+    <div class="painel">
+      <h3>Como ler</h3>
+      <p><strong>Linhas horizontais finas e paralelas</strong> são harmônicos: há uma nota definida. Voz limpa e berro com nota mostram isso.</p>
+      <p><strong>Linhas extras entre os harmônicos</strong> são subharmônicos: uma segunda estrutura vibrando mais devagar. É a marca do false cord estável e do canto de garganta.</p>
+      <p><strong>Chuvisco sem linhas</strong> é ruído: fonte irregular, como no fry scream e nos agudos rasgados.</p>
+      <p><strong>Faixas largas e escuras que mudam quando você troca de vogal</strong> são os formantes, o efeito do formato da boca e da garganta. Compare um "ó" com um "é" mantendo o mesmo som.</p>
+      <p>Use o medidor para treinar baixo: o desenho deve continuar rico com o nível lá embaixo.</p>
+    </div>
+  </div>
+</section>
+
+<section class="view" id="escuta">
+  <header class="fer-h"><p class="olho">Consulta</p><h1>Escuta guiada e vídeos</h1>
+    <p>O que ouvir em cada banda e onde ver demonstrações reais. As notas sobre como cada vocalista soa são leitura de ouvido, com o selo correspondente.</p></header>
+  <div class="prosa" style="margin-top:0">
+<!--PAG:escuta-->
+  </div>
+</section>
+
+<section class="view" id="glossario">
+  <header class="fer-h"><p class="olho">Consulta</p><h1>Glossário</h1>
+    <p>Os termos da comunidade de vocal extremo, quase todos em inglês, ao lado dos nomes anatômicos em português.</p></header>
+  <div class="prosa" style="margin-top:0">
+<!--PAG:glossario-->
+  </div>
+</section>
+
+<section class="view" id="referencias">
+  <header class="fer-h"><p class="olho">Consulta</p><h1>Referências</h1>
+    <p>Os números entre as aulas apontam para esta lista. Os artigos científicos foram localizados no PubMed e trazem o DOI. A pesquisa foi fechada em dezembro de 2026.</p></header>
+  <div class="prosa" style="margin-top:0">
+<!--REFS-->
+  </div>
+</section>
+
+</main>
+</div>
+
+<div class="narra" id="narra" hidden>
+  <span id="na-txt">Lendo a aula</span>
+  <button class="btn btn-fino" type="button" id="na-pausa">Pausar</button>
+  <button class="btn btn-fino" type="button" id="na-parar">Parar</button>
+  <label class="fraco">Velocidade <select id="na-vel" aria-label="Velocidade da leitura"><option value="0.85">0,85×</option><option value="1" selected>1×</option><option value="1.15">1,15×</option><option value="1.3">1,3×</option></select></label>
+</div>
+<div class="aviso" id="aviso" role="status" hidden></div>
